@@ -16,7 +16,7 @@
 #define LZFU_COMPRESSED 		0x75465a4c
 #define LZFU_UNCOMPRESSED		0x414c454d
 
-// initital dictionary
+// initial dictionary
 #define LZFU_INITDICT	"{\\rtf1\\ansi\\mac\\deff0\\deftab720{\\fonttbl;}" \
 						"{\\f0\\fnil \\froman \\fswiss \\fmodern \\fscrip" \
 						"t \\fdecor MS Sans SerifSymbolArialTimes Ne" \

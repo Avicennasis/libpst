@@ -169,7 +169,7 @@ void pst_debug_close(void) {
 void *pst_malloc(size_t size) {
     void *mem = malloc(size);
     if (!mem) {
-        fprintf(stderr, "pst_malloc: Out Of memory [req: %ld]\n", (long)size);
+        fprintf(stderr, "pst_malloc: Out of memory [req: %ld]\n", (long)size);
         exit(1);
     }
     return mem;
@@ -179,7 +179,7 @@ void *pst_malloc(size_t size) {
 void *pst_realloc(void *ptr, size_t size) {
     void *mem = realloc(ptr, size);
     if (!mem) {
-        fprintf(stderr, "pst_realloc: Out Of memory [req: %ld]\n", (long)size);
+        fprintf(stderr, "pst_realloc: Out of memory [req: %ld]\n", (long)size);
         exit(1);
     }
     return mem;
